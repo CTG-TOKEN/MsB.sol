@@ -1,3 +1,11 @@
+> **Legacy research notice (December 2026)**
+>
+> This repository preserves the original 2023 SecureSpeed concept and Solidity sketches for historical and research purposes. The original source includes multiple draft contracts, an unsupported compiler-version declaration, and placeholder cryptography. No successful build, independent security audit, production deployment, or real-world interoperability has been established here.
+>
+> This is not an implementation of Bitcoin Lightning, a working payment product, or an offer of financial services. The original proposal below describes design ideas rather than verified capabilities. Do not deploy these sketches or use them with real funds or sensitive data.
+
+---
+
 # MsB(SecureSpeed)
 
 # Introduction
